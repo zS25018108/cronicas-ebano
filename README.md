@@ -50,3 +50,4 @@ Un arma equipada suma su daño base al ataque. Si el ataque base es 0, no hay at
 - El historial se consulta como lista de solo lectura de objetos `RegistroCombate` inmutables.
 
 ## Enlace al video
+https://docs.google.com/videos/d/1PF_a2PaymenlbfmgPr1rTsG-lJ1pywKLGvv2jXMsvTk/play?usp=sharing
